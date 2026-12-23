@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://holopin.io/@janvi100104#">
-    <img src="https://www.holopin.io/@janvi100104#" alt="Holopin badges" />
+  <a href="https://holopin.io/@janvi100104">
+    <img src="https://www.holopin.io/@janvi100104" alt="Holopin badges" />
   </a>
 </p>
 
