@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 2 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -19,7 +22,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          user: janvi100104
+          user: janvibuilds
           filename: github-metrics.svg
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Kolkata
