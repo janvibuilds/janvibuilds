@@ -2,7 +2,7 @@ name: Generate Pacman Game
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "30 0 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -20,6 +20,17 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
+
+      # Publishing force-replaces the whole output branch, so carry over
+      # files published by other workflows (e.g. snake) to avoid wiping them.
+      - name: Preserve other files from output branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          if git clone --depth 1 --branch output "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/output-branch; then
+            rsync -a --exclude '.git' --exclude 'pacman-contribution-graph.svg' --exclude 'pacman-contribution-graph-dark.svg' /tmp/output-branch/ dist/
+          fi
 
       - name: Push pacman-contribution-graph.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
