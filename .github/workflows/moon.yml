@@ -24,4 +24,3 @@ jobs:
         with:
           commit_message: "chore(profile): update moon svg"
           file_pattern: moon.svg
-          push_options: --rebase
