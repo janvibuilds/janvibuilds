@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://holopin.io/@janvibuilds">
-    <img src="https://holopin.me/janvibuilds" alt="Holopin badges" />
+    <img src="https://www.holopin.io/@janvi100104#" alt="Holopin badges" />
   </a>
 </p>
 
