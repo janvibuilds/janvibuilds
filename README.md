@@ -152,7 +152,7 @@ I am growing a creator-first developer brand around full-stack products, backend
 <div align="center">
   <h2>🌟 Open Source Contributions 🌟</h2>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=janvibuilds&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=7aa2f7&area=true&area_color=bb9af7&hide_border=true" alt="GitHub Activity Graph" style="width:100%; max-width:1000px; height:auto;" />
+  <img src="https://raw.githubusercontent.com/janvibuilds/janvibuilds/main/activity-graph.svg" alt="GitHub Activity Graph" style="width:100%; max-width:1000px; height:auto;" />
 
   <img src="https://raw.githubusercontent.com/janvibuilds/janvibuilds/main/profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub Profile 3D Contrib" style="width:100%; max-width:1000px; height:auto;" />
 
@@ -196,6 +196,13 @@ I am growing a creator-first developer brand around full-stack products, backend
     </td>
   </tr>
 </table>
+
+---
+
+<h2 align="center">🚀 Recent Activity 🚀</h2>
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 ---
 
