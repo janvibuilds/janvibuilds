@@ -28,3 +28,4 @@ jobs:
         with:
           commit_message: "chore(profile): update activity graph"
           file_pattern: activity-graph.svg
+          push_options: --rebase

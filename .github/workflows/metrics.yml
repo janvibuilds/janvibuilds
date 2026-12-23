@@ -38,3 +38,4 @@ jobs:
         with:
           commit_message: "chore(profile): update github metrics"
           file_pattern: github-metrics.svg
+          push_options: --rebase

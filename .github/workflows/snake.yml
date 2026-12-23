@@ -25,13 +25,15 @@ jobs:
 
       # Publishing force-replaces the whole output branch, so carry over
       # files published by other workflows (e.g. pacman) to avoid wiping them.
+      # sudo is needed because Platane/snk runs in Docker and leaves dist/
+      # owned by root, which the runner user cannot write into.
       - name: Preserve other files from output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p dist
           if git clone --depth 1 --branch output "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/output-branch; then
-            rsync -a --exclude '.git' --exclude 'snake.svg' --exclude 'snake-dark.svg' /tmp/output-branch/ dist/
+            sudo rsync -rlpt --exclude '.git' --exclude 'snake.svg' --exclude 'snake-dark.svg' /tmp/output-branch/ dist/
           fi
 
       - name: Publish snake to output branch

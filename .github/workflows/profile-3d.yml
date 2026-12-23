@@ -29,3 +29,4 @@ jobs:
         with:
           commit_message: "chore(profile): update 3d contribution graph"
           file_pattern: profile-3d-contrib/*.svg
+          push_options: --rebase

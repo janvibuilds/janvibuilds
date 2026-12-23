@@ -28,3 +28,4 @@ jobs:
         with:
           commit_message: "chore(readme): update recent github activity"
           file_pattern: README.md
+          push_options: --rebase
